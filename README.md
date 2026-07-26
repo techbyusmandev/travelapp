@@ -8,7 +8,7 @@ This project focuses on creating a beautiful user experience while practicing ad
 
 ## 🚀 Live Demo
 
-🔗 https://travel-log-app-by-tech-by-usman.netlify.app/login
+🔗 https://travel-log-app-by-tech-by-usman.netlify.app/
 
 
 ## ✨ Features
