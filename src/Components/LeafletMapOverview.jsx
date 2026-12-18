@@ -10,7 +10,7 @@ export default function LeafletMapOverview({ position }) {
       scrollWheelZoom={true}
     >
       <TileLayer
-        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
+        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=YOUR_KEY"
         attribution="&copy; OpenStreetMap contributors &copy; CARTO"
       />
       <Marker position={position}>
